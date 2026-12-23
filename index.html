@@ -165,7 +165,11 @@
  }
 
  /* Hamburger Menu */
+ .menu-toggle { display: none; }
  .hamburger {
+ font-size: 1.6rem;
+ line-height: 1;
+ color: #f0f4f8;
  display: none;
  flex-direction: column;
  cursor: pointer;
@@ -443,6 +447,10 @@
  display: flex;
  }
 
+ .menu-toggle:checked ~ nav ul {
+ display: flex;
+ }
+
  .hamburger {
  display: flex;
  }
@@ -505,11 +513,8 @@ nav.pager a, nav.post-pager a, nav[data-site-documents="true"] a { display:inlin
  <header>
  <div class="header-inner">
  <a href="/" class="logo">마포 셔츠룸</a>
- <button class="hamburger" id="hamburger" aria-label="메뉴 열기">
- 
- 
- 
- </button>
+ <input type="checkbox" id="menu-toggle" class="menu-toggle" aria-label="메뉴 열기">
+ <label class="hamburger" for="menu-toggle" aria-label="메뉴 열기">&#9776;</label>
  <nav id="nav">
  <ul>
  <li><a href="#about">소개</a></li>
